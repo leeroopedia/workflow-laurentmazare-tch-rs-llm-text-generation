@@ -1,0 +1,23 @@
+# LLaMA Text Generation — Default Configuration
+#
+# This file documents the available configuration parameters.
+# Parameters can be overridden via command-line arguments.
+
+# Model configuration
+model:
+  size: "7b"            # Model size: 7b, 13b, 30b, 65b
+  context_size: 512     # Maximum context window (tokens)
+
+# Generation parameters
+generation:
+  max_tokens: 100       # Number of tokens to generate
+  temperature: 1.0      # Sampling temperature (0.1 = deterministic, 2.0 = creative)
+
+# Compute configuration
+compute:
+  dtype: "float16"      # Weight precision: float32, float16, bfloat16
+  device: null          # Device: null (auto-detect), "cpu", "cuda", "cuda:0", "mps"
+
+# File paths (must be provided via CLI)
+# weights: "llama.safetensors"
+# tokenizer: "llama-tokenizer.json"
